@@ -1,0 +1,26 @@
+models:
+  - name: "gpt2"                     # small (<1B)
+    hf_id: "gpt2"
+    max_new_tokens: 64
+
+  - name: "tinyllama"                 # medium (~6B)
+    hf_id: "TinyLlama/TinyLlama-1.1B-Chat-v1.0"
+    max_new_tokens: 64
+
+  - name: "falcon-1B"               # large (~7B) but login-free & modern
+    hf_id: "tiiuae/falcon-rw-1b"
+    max_new_tokens: 64
+
+dataset:
+  path: "config_examples/prompts.json"
+  input_key: "prompt"
+
+benchmark:
+  batch_size: 1
+  warmup_runs: 1
+  runs_per_prompt: 1
+  use_gpu_if_available: true
+  token_sample_rate: 0.05
+
+output:
+  results_dir: "results"

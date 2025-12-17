@@ -1,0 +1,5 @@
+[
+  {"id": "p1", "prompt": "Differentiate between Machine Learning and Deep Learning clearly."},
+  {"id": "p2", "prompt": "explain me the concepts of OOPS in python."},
+  {"id": "p3", "prompt": "Explain supervised learning clearly."}
+]
